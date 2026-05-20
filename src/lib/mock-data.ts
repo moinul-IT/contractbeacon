@@ -3,8 +3,8 @@ import type { User, Contract, ContractDocument, Approval, AuditEntry } from '@/t
 export const MOCK_USERS: User[] = [
   {
     id: 'u1',
-    email: 'moinul.khan@lanterncommunity.org',
-    full_name: 'Moinul Khan',
+    email: 'admin@lanterncommunity.org',
+    full_name: 'Admin User',
     role: 'admin',
     status: 'active',
     created_at: '2024-01-10T09:00:00Z',
