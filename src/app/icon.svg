@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Purple rounded background -->
+  <rect width="32" height="32" rx="7" fill="#534AB7"/>
+
+  <!-- Lightbulb body -->
+  <path
+    d="M16 7C12.41 7 9.5 9.91 9.5 13.5c0 2.3 1.17 4.32 2.95 5.52V21c0 .55.45 1 1 1h5.1c.55 0 1-.45 1-1v-1.98C21.33 17.82 22.5 15.8 22.5 13.5 22.5 9.91 19.59 7 16 7z"
+    fill="white"
+  />
+
+  <!-- Base band 1 -->
+  <rect x="13.25" y="22.25" width="5.5" height="1.4" rx="0.7" fill="white" opacity="0.85"/>
+
+  <!-- Base band 2 (tapered) -->
+  <rect x="14" y="24" width="4" height="1.3" rx="0.65" fill="white" opacity="0.6"/>
+</svg>
