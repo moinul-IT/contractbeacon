@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Root → dashboard
+[[redirects]]
+  from = "/"
+  to = "/dashboard"
+  status = 301
+
+# SPA fallback — all unmatched routes served by Next.js
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
