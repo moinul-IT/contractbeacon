@@ -30,7 +30,7 @@ export const metadata: Metadata = {
       'Contract lifecycle management for Lantern Community Services.',
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: 'ContractBeacon',
     description:
       'Contract lifecycle management for Lantern Community Services.',
